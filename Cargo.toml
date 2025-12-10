@@ -19,13 +19,13 @@ verbatim = ["syn/parsing"]
 
 [dependencies]
 proc-macro2 = { version = "1.0.80", default-features = false }
-syn = { version = "2.0.105", default-features = false, features = ["full"] }
+syn = { version = "2", git = "https://github.com/DJMcNab/syn.git", rev = "7680cb0c1d7cbf812118081dbcdfe5bc67083488", features = ["full"] }
 
 [dev-dependencies]
 indoc = "2"
 proc-macro2 = { version = "1.0.80", default-features = false }
 quote = { version = "1.0.35", default-features = false }
-syn = { version = "2.0.105", default-features = false, features = ["clone-impls", "extra-traits", "parsing", "printing", "visit-mut"] }
+syn = { version = "2", git = "https://github.com/DJMcNab/syn.git", rev = "7680cb0c1d7cbf812118081dbcdfe5bc67083488", features = ["clone-impls", "extra-traits", "parsing", "printing", "visit-mut"] }
 
 [package.metadata.docs.rs]
 targets = ["x86_64-unknown-linux-gnu"]
